@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-potato: #9b4d72;
+  --color-potato-dark: #7a3b5b;
+  --color-potato-light: #b76b90;
+  --color-cream: #fbf3e4;
+  --color-straw: #e4c06a;
+  --font-sans: var(--font-geist-sans);
+}
+
+:root {
+  --background: #fbf3e4;
+  --foreground: #3a2230;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
